@@ -1,4 +1,66 @@
 {
-  "news": {},
-  "technical": {}
+  "news": {
+    "21f36b1048293171fbca35437f4e20f75d6494f780fbed9fcc14c51a1141144b": {
+      "seen": 1796883159.20127,
+      "title": "Nephrocare Health Services Discloses Pampanga Asset Acquisition - Multibagg AI"
+    },
+    "6da547e95c37afc15f4e3848cbbf92e270669c0be3782402f350a153804eef21": {
+      "seen": 1796883159.20127,
+      "title": "Indian shares inch lower after US rate hike; IT declines after recent gains - Reuters"
+    },
+    "bd8d3aa1dfd70c336fe045f3463d06781494978d74ce9aeef8fbbd2dbdd6616e": {
+      "seen": 1796883159.20127,
+      "title": "Stock Of The Day \n\nBuy Adani Power Futures:\nSL 183 Tgt 189, 191, 193\nPost block deal, stock is at good level. \n\nZydus Life Futures:\nCompany entered an exclusive license for a big d"
+    },
+    "ea9f9a304df26a59ad604c166f948e74b5ac2d3d8fd267ac0306767c55c0d2a7": {
+      "seen": 1796883159.20127,
+      "title": "Apollo Micro Systems publishes Q1FY27 results, reports ₹251.3 crore revenue - scanx.trade"
+    },
+    "3d32e0f2e9e46d7ebbace707d3fd0bda24ba941f8359df7692427b97448ea796": {
+      "seen": 1796883159.20127,
+      "title": "Emmforce Autotech Limited Submits Merger Transcript, Targets 12% EPS - Multibagg AI"
+    },
+    "9cf47017db5ac2ea811e1f805f2a39daf0210c5666c130f6b91f6c633f4f676c": {
+      "seen": 1796883159.20127,
+      "title": "Stocks to watch, Dec 10: Coal India, HFCL, SAIL, Aditya Infotech, Coforge, Mphasis, IRB Infra - Upstox"
+    },
+    "1f41acece36e573b024f79b69c7c2c49754fadcdc1728c5d4454a8245fb5fdad": {
+      "seen": 1796883159.20127,
+      "title": "Why US Fed Hiked Interest Rates And What It Means For India, World Economy - NDTV"
+    },
+    "2f3ad9f91cd967f565d9fa242d239ac9ad8f999ed9efe2d3b2a9c2118ff4eedf": {
+      "seen": 1796883159.20127,
+      "title": "Power Grid Corp Wins Major Leh Renewable Energy Project | Infosys Partners TITAN Group for AI Transformation | Top Buzzing Stocks Today - Equitymaster"
+    },
+    "4ff814b5f7df45539d499138ec389a321e83f608af513fb8162a633626597f3f": {
+      "seen": 1796883159.20127,
+      "title": "Popees Baby Care India Proposes ₹499.54 Crore Swap for 96.99% Stake - Multibagg AI"
+    },
+    "6a8e17de8ad0b99b3a2caf160dea1894375d57bc2c8258cd920876b56c6e28cf": {
+      "seen": 1796883159.20127,
+      "title": "A-One Steels India Approves Vanya Buyout for Full Ownership - Multibagg AI"
+    },
+    "ff19c2e854784302a7b6538766c9411da1141bd607d1837dd1e07439789fd4b2": {
+      "seen": 1796883159.20127,
+      "title": "Uday Kotak compares India and China stock market returns, says India must step up on trade - CNBC TV18"
+    },
+    "c622a2027186033c555c5a1b2fb7bf95327a307c58f5c84b2db784abee5208cd": {
+      "seen": 1796883159.20127,
+      "title": "Infosys Share Price - Live NSE: INFY Stock Price & Chart - Upstox"
+    }
+  },
+  "technical": {
+    "RELIANCE.NS": {
+      "active": false,
+      "bar_time": ""
+    },
+    "TCS.NS": {
+      "active": false,
+      "bar_time": ""
+    },
+    "INFY.BO": {
+      "active": false,
+      "bar_time": ""
+    }
+  }
 }
