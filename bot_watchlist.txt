@@ -1,0 +1,5 @@
+# Add one symbol per line. NSE symbols default to .NS; use .BO for BSE.
+# Example:
+# RELIANCE
+# TCS
+# INFY.BO
